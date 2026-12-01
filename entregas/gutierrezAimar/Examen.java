@@ -60,18 +60,7 @@ public class Examen {
     } else if (opcion.equalsIgnoreCase("q")) {
         jugando = false;
     }
-} while (jugando);
-ystem.out.println("\nint[][] mundo = {");
-        for (int f = 0; f < filas; f++) {
-            System.out.print("        { ");
-            for (int c = 0; c < columnas; c++) {
-                System.out.print(mundo[f][c] + (c < columnas - 1 ? ", " : ""));
-            }
-            System.out.println(" }" + (f < filas - 1 ? "," : ""));
-        }
-        System.out.println("};");
 
-        scanner.close();
     }
 
     static void limpiarPantalla() {
